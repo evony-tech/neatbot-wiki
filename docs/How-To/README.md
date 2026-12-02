@@ -1,0 +1,21 @@
+# How To
+
+
+- [Abbreviations](Abbreviations.md)
+- [AutorunScripts](AutorunScripts.md)
+- [Captcha](Captcha.md)
+- [FAQ](FAQ.md)
+- [ForumLinking](ForumLinking.md)
+- [GlobalGoals](GlobalGoals.md)
+- [InLineCommands](InLineCommands.md)
+- [Items](Items.md)
+- [LumberFarming](LumberFarming.md)
+- [MapColors](MapColors.md)
+- [Proxies](Proxies.md)
+- [References](References.md)
+- [References-Kento11](References-Kento11.md)
+- [RemoteCommands](RemoteCommands.md)
+- [SmartFarming](SmartFarming.md)
+- [Speedups](Speedups.md)
+- [StartupParameters](StartupParameters.md)
+- [StorageLocations](StorageLocations.md)

@@ -1,0 +1,22 @@
+# Hero Commands
+
+
+- [ChangeHeroName](ChangeHeroName.md)
+- [FindHero](FindHero.md)
+- [FireHero](FireHero.md)
+- [GetSpamHero](GetSpamHero.md)
+- [HeroRoute](HeroRoute.md)
+- [ListAllHeroes](ListAllHeroes.md)
+- [PersuadeHero](PersuadeHero.md)
+- [ReleaseHero](ReleaseHero.md)
+- [RenameHero](RenameHero.md)
+- [RewardHeroes](RewardHeroes.md)
+- [SetMayor](SetMayor.md)
+- [SetMayorByName](SetMayorByName.md)
+- [UpLevelHeroes](UpLevelHeroes.md)
+- [UseAngelItem](UseAngelItem.md)
+- [UseDevilItem](UseDevilItem.md)
+- [UseHeroItem](UseHeroItem.md)
+- [WaitHero](WaitHero.md)
+- [WaitHeroLost](WaitHeroLost.md)
+- [WaterHero](WaterHero.md)

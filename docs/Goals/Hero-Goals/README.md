@@ -1,0 +1,20 @@
+# Hero Goals
+
+
+- [CapturedFireLimit](CapturedFireLimit.md)
+- [FastHero](FastHero.md)
+- [Hero](Hero.md)
+- [HeroFireLimit](HeroFireLimit.md)
+- [HomeHeroes](HomeHeroes.md)
+- [KeepAttHome](KeepAttHome.md)
+- [KeepCapturedHeroes](KeepCapturedHeroes.md)
+- [KeepHeroes](KeepHeroes.md)
+- [NoLevelHeroes](NoLevelHeroes.md)
+- [NpcHeroes](NpcHeroes.md)
+- [SpamHeroes](SpamHeroes.md)
+- [Training](Training.md)
+- [Training10](Training10.md)
+- [TrainingHero](TrainingHero.md)
+- [TrainInt](TrainInt.md)
+- [TrainPol](TrainPol.md)
+- [ValleyHeroes](ValleyHeroes.md)
