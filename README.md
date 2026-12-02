@@ -27,9 +27,10 @@ problems we'd love help with:
 - **Broken / outdated code examples** — some scripts reference commands or
   behavior that changed in later bot versions; examples should be tested and
   corrected.
-- **Dead image links** — many screenshots were hosted on postimg/tinypic/imgur
-  accounts that no longer exist. Replacing them with fresh screenshots (or
-  committing images into the repo under `assets/`) is very welcome.
+- **Dead image links** — 41 images had no archive.org capture and need
+  re-screenshotting: see **[MISSING-IMAGES.md](MISSING-IMAGES.md)** for the
+  full list with context of what each one showed. (18 others were already
+  recovered from the Wayback Machine into `assets/`.)
 - **Formatting leftovers** — a few pages still carry artifacts from the old
   wiki markup.
 - **Missing pages** — if you remember how something worked and it isn't
