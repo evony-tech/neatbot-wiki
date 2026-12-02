@@ -29,13 +29,13 @@ You're going to need a couple scary looking keys from the forum, here's how to f
 First, click your user control panel on the top left of the forum
 ```
 
-![](http://i.imgur.com/7koP1pA.png)
+![](http://i.imgur.com/7koP1pA.png) *(dead link — no archive.org capture found)*
 
 ```
 Now click to view your Profile. If this is your first time viewing your profile and/or a newly created account on the forum, please scroll to the bottom and hit "Submit". This will ensure the next stuff is saved for you to start using.
 ```
 
-![](http://i.imgur.com/j9Mlg1w.png)
+![](http://i.imgur.com/j9Mlg1w.png) *(dead link — no archive.org capture found)*
 
 ```
 Next, copy your shared secret key and enter it at the bottom of the director under "Custom Params" as -ssk <yourkeyhere>.  
@@ -53,13 +53,13 @@ If you already had stuff in that box, just add the ssk and token to the beginnin
 *Not really important note* If you want to shut up the "Decaptcher username/password/port/network error" errors you can also add -captchaautosolve 0 to the Custom Params box on the Director to disable the bot's captcha solving routines. No servers have captchas right now, so it's not needed.
 ```
 
-![](http://i.imgur.com/lpm3dx7.png)
+![](http://i.imgur.com/lpm3dx7.png) *(dead link — no archive.org capture found)*
 
 ```
 Now restart all your bots. DO NOT refresh your forum profile page until your bots are finished restarting. If you refresh it will create a new authentication token. If you do refresh and get a new one, replace the one at the bottom of the Director with it. You can look at the bots near the top of the log window when they log in and see if it worked or not. If it worked you'll see a message in black saying you've linked to the forum successfully. If it failed you'll see a message in red telling you that your token or ssk or whatever was wrong. If it fails, just refresh the profile page and grab a new token and try again.
 ```
 
-![](http://i.imgur.com/5hnO1Oi.png)
+![](http://i.imgur.com/5hnO1Oi.png) *(dead link — no archive.org capture found)*
 
 ```
 After all your bots have started up, you can safely refresh the profile page. You should see all your bot's userhashes entered in the bottom. These hashes are found in the bot's Global Settings -> About tab, if you're curious or want to add/remove one manually.  
@@ -67,7 +67,7 @@ After all your bots have started up, you can safely refresh the profile page. Yo
 After successfully linking your bots to your forum account, delete the -ssk and -token entries at the bottom of the Director in the "Custom Params" box.
 ```
 
-![](http://i.imgur.com/KmzM2AI.png)
+![](http://i.imgur.com/KmzM2AI.png) *(dead link — no archive.org capture found)*
 
 ```
 You only have to setup your bots like this one time. Once you're done setting them up, delete the -ssk and -token entries as stated above (and the -captchaautosolve 0 one if you added it too). Enjoy and thank you for supporting NeatBot as a VIP member!

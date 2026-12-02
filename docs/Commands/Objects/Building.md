@@ -30,4 +30,4 @@ When referencing these objects via a function, please see BuildingFunctions. For
 
 ** Position IDs for Building **
 
-![](http://i.imgur.com/IRtmGbf.png) ![](http://i.imgur.com/r1Voz7t.png)
+![](../../../assets/commands-city-commands-create-1.png) ![](../../../assets/commands-city-commands-create-2.png)

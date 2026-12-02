@@ -63,4 +63,4 @@ Using highestlevel or level10 arguments will utilize a mich script when used wit
 
 Position IDs are as follows:
 
-![](http://i.imgur.com/IRtmGbf.png) ![](http://i.imgur.com/r1Voz7t.png)
+![](../../../assets/commands-city-commands-create-1.png) ![](../../../assets/commands-city-commands-create-2.png)

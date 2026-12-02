@@ -11,7 +11,7 @@ The demosite command allows you to demolish/downgrade 1 level of the building lo
 
 Position IDs are as follows:
 
-![](http://i.imgur.com/IRtmGbf.png) ![](http://i.imgur.com/r1Voz7t.png)
+![](../../../assets/commands-city-commands-create-1.png) ![](../../../assets/commands-city-commands-create-2.png)
 
 For renovating a newly capped npc, the position IDs are as follows:
 **Position:** `Building`

@@ -82,7 +82,7 @@ This addEvent method also allows you to use HTML markup within the event. This m
 
 Example:
 
- . ![](http://s2.postimg.org/fjszrspax/8_MXMAg_J.png)
+ . ![](http://s2.postimg.org/fjszrspax/8_MXMAg_J.png) *(dead link — no archive.org capture found)*
 
 ```
 **Note**

@@ -35,4 +35,4 @@ Create is used to build a building on an empty space, if there are no spaces to 
 
 A specific position ID can be given with create for building, as shown in the 4th and 5th examples above. Use the following numbers for each tile:
 
-![](http://i.imgur.com/IRtmGbf.png) ![](http://i.imgur.com/r1Voz7t.png)
+![Demo city screenshot](../../../assets/commands-city-commands-create-1.png) ![Demo city screenshot](../../../assets/commands-city-commands-create-2.png)

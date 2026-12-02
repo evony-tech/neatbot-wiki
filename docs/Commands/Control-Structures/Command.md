@@ -16,7 +16,7 @@ command "who " + var
 
 Don't let the +s and "s throw you off. They're not as complicated as they look. Try it in color:  
 
-![](http://i.imgur.com/8Iv5MPa.png)
+![Command example screenshot](../../../assets/commands-control-structures-command-1.png)
 
 You can find a list of all the In-Line Commands here: *InLineCommands*. 
 

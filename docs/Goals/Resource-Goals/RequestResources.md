@@ -13,7 +13,7 @@ Requestresources is used to instruct the bot to automatically request certain re
 
 Since a picture speaks a thousand words...
 
-![](http://i.imgur.com/g3fA4MT.png)
+![Request resources screenshot](../../../assets/goals-resource-goals-requestresources-1.png)
 
 Requestresources tends to look more complicated than it is. The things to remember are as follows:
 

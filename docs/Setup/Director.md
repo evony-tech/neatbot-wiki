@@ -18,13 +18,13 @@ Step 1: Download the Director and place it in the same folder you have your bot.
 Step 2: Run the Director. At the bottom right, click Change Bot, navigate to your current Neatbot.exe, and select it. The bot name and path will show up on the Director after it's selected.
 ```
 
-![](http://i.imgur.com/hXsjGK4.png)
+![Director setup screenshot](../../assets/setup-director-2.png)
 
 ```
 Step 3: Type in the name of your first account in the box at the top, click Add.
 ```
 
-![](http://i.imgur.com/xPvjUuz.png)
+![Director setup screenshot](../../assets/setup-director-6.png)
 
 ```
 Step 4: In the window that opens, fill out the information as desired...
@@ -51,29 +51,29 @@ Profile Params: this is where you can give specific StartupParameters for this p
 Don't forget to click "Save" when you're done.
 ```
 
-![](http://i.imgur.com/zFzzvQb.png)
+![Director setup screenshot](../../assets/setup-director-7.png)
 
 ```
 Step 5: Back on the main Director screen, make sure "Enabled" is checked if you wish for bots to be restarted on the schedule you set. It's also necessary if you want it to restart closed or crashed bots as instructed with "Keep bot running" in step 4 above.
 ```
 
-![](http://i.imgur.com/rFR3OIN.png)
+![Director setup screenshot](../../assets/setup-director-4.png)
 
 ```
 Step 6: That's it, now repeat steps 3 & 4 for each account you have using a unique profile name and window title for each. If Enabled is checked as shown above, the bots should be launching as you add them. You can stop/restart/run these bots with the buttons on the right side of the Director's main window. Once you've got them all created, logged on, and their goals loaded & saved I suggest you click Backup All Bots once to get a good starting backup just in case.
 ```
 
-![](http://i.imgur.com/YV2ZpVD.png)
+![Director setup screenshot](../../assets/setup-director-1.png)
 
 ```
 Extra hint: You can right click on any selected profile to get even more options. The most useful of these is "Override last launched limit". The Director will only try to start each bot once every 5 minutes to prevent double launching them due to computer lag. So if you should start, stop, and try to restart one quickly it won't work. You can click this to override that timer and let it restart immediately.
 ```
 
-![](http://i.imgur.com/mpeRVO3.png)
+![Director setup screenshot](../../assets/setup-director-3.png)
 
 ```
 Extra hint #2: You can select all profiles or a group of profiles by selecting the top most one, holding shift, and then selecting the bottom most one. You can also select multiple profiles by holding ctrl while clicking each one you want selected. You can also deselect one or more profiles from a group selection by selecting them all first, then holding ctrl and clicking on each one you want to deselect.
 ```
-![](http://i.imgur.com/t4Up4K3.png)
+![Director setup screenshot](../../assets/setup-director-5.png)
 
 Enjoy your Director!

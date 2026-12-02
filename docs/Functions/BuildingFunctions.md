@@ -46,7 +46,7 @@ echo city.getBuildingByPosId(2).name
 
 You can find the positions with this:
 
-![](http://i47.tinypic.com/21c5gro.jpg) ![](http://i.imgur.com/r1Voz7t.png)
+![](http://i47.tinypic.com/21c5gro.jpg) *(dead link — no archive.org capture found)* ![](../../assets/commands-city-commands-create-2.png)
 
 ### countBuilding
 **Usage:** `city.countBuilding(BuildingType[,MinLevel[,MaxLevel]])`

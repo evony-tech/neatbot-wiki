@@ -11,7 +11,7 @@ Sendtroops is used to instruct the bot to automatically transport certain troops
 
 Since a picture speaks a thousand words...
 
-![](http://i.imgur.com/YlDcWHt.png)
+![Send troops screenshot](../../../assets/goals-troop-goals-sendtroops-1.png)
 
 Sendtroops tends to look more complicated than it is. The things to remember are as follows:
 

@@ -19,17 +19,17 @@ The Window Title should be a unique name to identify each account you're running
 
 You can check the *Auto Login*, *Set Goals*, and *Netbook Mode* boxes if you would like to have the bot automatically log in when started, automatically set goals, and condense the graphical display for smaller screensizes, respectively. *Auto Login* and *Set Goals* are recommended if you will be using the Director to auto-restart your bots.
 ```
-![](http://img259.imageshack.us/img259/3228/a9c19f20c5bc42c3b4b6aa6.png)
+![Windows binary setup screenshot](../../assets/setup-mac-binary-2.png)
 
 ```
 Once logged in, right click anywhere in the bot and click "Settings".
 ```
-![](http://img208.imageshack.us/img208/4987/c22f2710c4024b48a30cf65.png)
+![Windows binary setup screenshot](../../assets/setup-mac-binary-1.png)
 
 ```
 In the window that pops up, slide the bar to the right to increase the storage size allowed by Flash for the bot. If you set this too small, you will have a problem with goals and scripts not saving. Click Close on the popup when you've adjusted it.
 ```
-![](http://imageshack.us/a/img29/278/linuxsetup3.png)
+![](http://imageshack.us/a/img29/278/linuxsetup3.png) *(dead link — no archive.org capture found)*
 
 ```
 If you plan to run multiple accounts with the bot, it is suggested you use the *Director* or the Manager to launch them. You are able to run the bot by itself without these launching programs, but you will need to type in the email and password and server each time you run the .exe for the next account.
