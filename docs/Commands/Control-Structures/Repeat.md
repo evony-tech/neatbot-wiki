@@ -9,7 +9,7 @@
 
 The repeat command will simply repeat the previous line of script the specified number of times. No parameter, or a parameter of 0 (ie - repeat 0), will repeat the previous line indefinitely.
 
- . ```
+ ```
 //================================
 // Attack 2 targets, then upgrade
 // your cottages first, followed

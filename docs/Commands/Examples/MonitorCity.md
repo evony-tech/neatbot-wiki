@@ -6,7 +6,7 @@ This script is run from one city only, and monitors all of them. It will alert y
 
 Please read the //Comment lines in the script to know where to edit stuff.
 
- . ```
+ ```
 // Only put this in one city to run. Does not need to be in all.
 // It will check all your cities for incoming attacks and food shortage and broken gates.
 // When incoming attacks are spotted or your gates are broken, it will talk outloud thru your speakers, and in ally chat.

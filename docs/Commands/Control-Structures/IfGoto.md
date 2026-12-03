@@ -13,7 +13,7 @@ In the following example, we check first line if your account is female. If it i
 
 Once at label imaGirl or imaGuy, it will print a message to your bot's log window and then jump to label TheEnd. As with regular *Goto*, once the bot has jumped to a new line, it continues line by line down the script. I've prevented the bot from continuing with the lines below it in this script by creating an empty "dead end" label at the bottom of the script. Each label will go there, have nothing else to do, and thus the script will end.
 
- . ```
+ ```
 1: ifgoto ( m_context.Player.playerInfo.sex == 1 ) imaGirl
 2: ifgoto ( m_context.Player.playerInfo.sex == 0 ) imaGuy
 3: goto imNotSure

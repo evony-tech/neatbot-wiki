@@ -6,7 +6,7 @@
 **Example:** `setmayor pol`
 
 Valid Arguments:
- .```
+ ```
 att or atk or attack
 pol or politics
 int or intel or intelligence
@@ -17,7 +17,7 @@ This command will change your current mayor for one of the specified attributes 
 
 **examples:**
 
- .```
+ ```
 // appoints highest politic hero to mayor
 setmayor pol
 

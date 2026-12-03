@@ -35,7 +35,7 @@ Sendresources tends to look more complicated than it is. The things to remember 
 
  * By default the bot will only allow 1 mission per destination at a time in the rally. This means if this city is sending to or returning from city A then another send to city A will not happen until the existing one lands and returns. You can override this using the /slots switch. For example:
 
- .```
+ ```
 sendresources /slots=3 any food 1b 100m 50m 100m
 sendresources any food 1b 100m 50m 100m /slots:2
 ```

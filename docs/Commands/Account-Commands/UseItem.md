@@ -11,7 +11,7 @@ To use an item, you may use the common name (i.e., Chain Helm of Beowulf) or the
 
 To use an amulet, you can type any of the following:
 
- . ```
+ ```
 useitem amulet
 useitem amulet5
 useitem amulet 3

@@ -14,7 +14,7 @@
 
 Allows you to repeat your entire script, or using a label repeat parts of a script. No parameter, or a parameter of 0 (ie - loop 0), will repeat the script indefinitely.
 
- . ```
+ ```
 //===============================
 // Upgrade everything in your
 // city, as long as tech and

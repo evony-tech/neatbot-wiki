@@ -15,7 +15,7 @@ This next line is going to check if your city has over 150k iron, and if so jump
 
 If at any point in the script or any subroutine, one of the checks had failed then the bot would not jump to that subroutine, and would instead move to the next line. For example, if at the very first line you did not have 250k+ stone, the bot would have not jumped to label CheckATT but would instead have moved to line 2 and checked for 150k+ iron. If that failed also, then the bot would have slept until it was time to check again for resources.
 
- . ```
+ ```
 ifgosub ( m_city.cityManager.resource.stone.amount > 250000 ) CheckATT
 ifgosub ( m_city.cityManager.resource.iron.amount > 150000 ) CheckTrain
 sleep rnd:3000

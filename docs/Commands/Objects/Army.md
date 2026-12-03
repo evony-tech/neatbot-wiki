@@ -56,7 +56,7 @@ troop | Object | Object describing the army troops. See below.
 
 **Examples**
 
- . ```
+ ```
 // List the origin and target of the 1st marching wave of your troops
 origin = city.selfArmies[0].startPosName
 target = city.selfArmies[0].targetPosName
@@ -85,7 +85,7 @@ Result:
 
 **Example**
 
- . ```
+ ```
 // This sample script outputs the amount of food carried by the first army in the Armies window
 res = city.selfArmies[0].resource
 echo "Food amount is " + res.food
@@ -113,7 +113,7 @@ scouter
 swordsmen
 archer
 
- . ```
+ ```
 // This sample script outputs the amount of ballista incoming in the first enemy army wave in the Armies window
 echo "Ballista amount is " + city.enemyArmies[0].troop.ballista
 ```

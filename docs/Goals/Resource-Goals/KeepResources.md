@@ -22,7 +22,7 @@ When not specifying a troop type other than transports, the last number (minimum
 
 By default the bot will only allow 1 mission per destination at a time in the rally. This means if you're sending to or returning from city A, then another send to city A will not happen until that one lands and returns. You can override this using the /slots switch. For example:
 
- .```
+ ```
 keepresources /slots=3 111,222 w:20m 5m
 keepresources 111,222 w:20m 5m /slots:2
 ```

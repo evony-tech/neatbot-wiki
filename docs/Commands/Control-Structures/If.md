@@ -10,7 +10,7 @@ Just like the IfGoto and IfGosub commands, this will check if some condition is 
 In the example above, if the city has less than 20k archers, then it will train 5k archers with the hero BigDude and carry on to the next line (if one exists). 
 
 If can also use goto/gosub jumps to labels in it, for example:
- .```
+ ```
 if (city.troop.archer < 20k) gosub trainarchers
 sleep 300
 loop
@@ -22,6 +22,6 @@ gosubreturn
 
 While we do not yet support && and || operations in Ifs, you can check for more than one condition to be met with nested Ifs, for example:
 
- .```
+ ```
 if (a == 1) if (b == 1) echo "Both a and b are equal to 1"
 ```

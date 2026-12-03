@@ -22,7 +22,7 @@ When the @ symbol is used, the bot will pause until the specific time indicated,
 
 When rnd is used, the bot will sleep a random number of seconds, either up to the max seconds given, or between a min seconds and maxseconds given.
 
- . ```
+ ```
 //Sleeps the script for 30 seconds
 sleep 30
 //Sleeps the script for 2 minutes 45 seconds

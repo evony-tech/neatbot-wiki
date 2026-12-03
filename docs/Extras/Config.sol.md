@@ -6,7 +6,7 @@ The Config.sol file is not actually an extra file you can create to use with you
 
 You can view information in Config.sol through the bot using Config.whatever. All of the startup parameters settings can be viewed this way. Some of, but not all, of the information you can access here is:
 
- .```
+ ```
 Config.username
 Config.password
 Config.server
@@ -23,13 +23,13 @@ Note that the *C* in *Config* is capitalized. This is required. For a full list 
 
 Now for the really neat bit of Config.sol... you can also store custom information in here using startup parameters and then retrieve it later. For example:
 
- .```
+ ```
 -owner Bob
 ```
 
 You could enter the above in the Director custom profile parameters or custom parameters box and it would setup an entry "owner" with the value "Bob" in the Config.sol file. You could later access this in the bot as Config.owner.
 
- .```
+ ```
 ...
 if (city.enemyArmies[0].king == Config.owner) return // go back to wherever we were and let our owner attack us
 execute "alliancechat Help! Help! I'm under attack from someone other than {Config.owner}!!"  // we didn't return above, so yell for help

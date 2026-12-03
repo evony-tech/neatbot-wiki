@@ -37,7 +37,7 @@ You may specify the location of a building to demo with @. For example *demo b @
 
 You may also use dynamite with the Demo command. Just add the /dynamite flag to your demo command. For example *demo /dynamite fo* would use dynamite to completely demolish the forge, while *demo /dynamite any @13* would use dynamite to completely demolish any building at position 13.  See below for position ids.
 
- . ```
+ ```
 demo c level10
 repeat 5
 demo c

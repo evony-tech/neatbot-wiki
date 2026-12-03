@@ -13,20 +13,20 @@ All of the following can be found individually in the various script description
 
 To begin, a script can be as simple as:
 
- . ```
+ ```
 attack 111,222 any,Goliath s:100k
 ```
 
 This tells the bot to *Attack* 111,222 with any hero other than Goliath using 100k scouts. But let's say you want to attack it 8 times. Rather than typing the same line eight times, you can tell it to *Repeat* 8 times:
 
- . ```
+ ```
 attack 111,222 any,Goliath s:100k
 repeat 8
 ```
 
 Now let's say you want to plan this attack with your buddy, so you want the bot to wait till 10AM your time to begin executing the script. Rather than sitting around waiting to hit start, you could tell the bot to *Sleep* until a certain time:
 
- . ```
+ ```
 sleep @:10:00:00
 attack 111,222 any,Goliath s:100k
 repeat 8
@@ -34,7 +34,7 @@ repeat 8
 
 Of course, in the example above it would be better to use the landing time in the attack line itself so that the scouts arrive at 10 rather than get sent at 10.. but I'm just giving examples of how to use different types of script commands here. Now, let's say you want to make sure you have at least 1mil scouts on hand before your bot suicides 800k of them with your script, but since you won't be home when it launches at 10AM you need the bot to check and warn your buddy if it's not gonna attack. You can do all of this like so:
 
- . ```
+ ```
 // First let's wait till it's 10AM before we check or do anything
 1: sleep @:10:00:00
 
@@ -64,13 +64,13 @@ Now.. that big ole city.troop.scouter thing probably looks pretty scary doesn't 
 
 Ok.. so you have the above script but now Buddy tells you that he wants to do this same thing every day with a different target each day. Normally you would just scroll down and change 111,222 in the coordinates to a new target, but for the sake of teaching you, we're gonna do it using a simple replacement variable. This is just temporary storage for some value, that you can use somewhere else. In this example at the very top of our script we're gonna set it:
 
- . ```
+ ```
 set target 111,222
 ```
 
 That's all, now "target" is a variable who's value is set to 111,222. Later in the script we can reference it by adding % in front and behind it, like so:
 
- . ```
+ ```
 attack %target% any,Goliath s:100k
 ```
 

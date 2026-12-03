@@ -36,7 +36,7 @@ Put an application in to join an alliance.
 
 Views the specified page number of your army reports, or page 1 if none specified. The display is as follows:
 
- . ```
+ ```
 17:10:11  Page: 1/1
 17:10:23  ATT Attack Reports on Sun May 22 2011 02:44:54 PM from MyCit(111,222) to Barbarian's city(111,223)
 17:10:23  Info: The Loyalty of this city is 88.
@@ -116,7 +116,7 @@ This command allows you to search for castles. In the 1st example, the bot would
 
 Displays the specified page of mail. Displays the 1st page of the mail if no page number is given.
 
- . ```
+ ```
 23:23:16  Command: listmail 2
 23:23:16  Page: 2/6
 23:23:19  [10123:MyFriend>Botter] hello on Mon May 23 2011@04:42:17 PM
@@ -136,7 +136,7 @@ Are u single?
 
 Displays the specified page of your outbox. Displays the 1st page of the outbox if no page number is given.
 
- . ```
+ ```
 23:27:38  Command: listsentmail
 23:27:38  Page: 1/123
 23:27:42  [10123:Botter>MyFriend] Reply:hello on Mon May 23 2011@09:11:09 PM
@@ -153,7 +153,7 @@ go away...
 
 Displays the specified page of your system mail. Displays the 1st page of system mail if no page number is given.
 
- . ```
+ ```
 23:31:27  Command: listsystemmail
 23:31:27  Page: 1/1
 23:31:29  [10123:Sytem>Botter] Resetting the $5 for 250 cents worth? WOW! Check this out! on Mon May 23 2011@10:41:49 PM
@@ -168,7 +168,7 @@ Blah blah blah.
 
 Displays information about a certain coordinate.
 
- . ```
+ ```
 23:33:07  Command: loc 111,222
 23:33:11  Location: 111,222: NPC 5(111,222) peace, Barbarian's city LOWER LORRAINE, belongs to none
 ```
@@ -185,7 +185,7 @@ Sends a mail to the specified person. In the example above, I would send a mail 
 
 List the members in your alliance.
 
- . ```
+ ```
 23:40:41  Command: members
 23:40:41  Alliance members:
 23:40:41   Member1 Member pres: 2827841 last: Mon May 23 2011 11:30:01 PM
@@ -202,7 +202,7 @@ List the members in your alliance.
 
 Displays your army report headers from the specified page. If no page is given, page 1 will be displayed.
 
- . ```
+ ```
 23:47:48  Command: quickarmyreport
 23:47:48  Page: 1/1
 23:47:48  [10612]ATT Attack Reports from ACity(111,111) to Barbarian's city(111,112) on Mon May 23 2011 09:27:33 PM
@@ -222,7 +222,7 @@ Quit your alliance.
 
 Displays a URL link and summary of the results of a specific battle report. Report ID's can be obtained via \quickarmyreport.
 
- . ```
+ ```
 23:51:32  Command: readreport 10656
 23:51:33  ATT Attack Reports on Mon May 23 2011 04:27:04 PM from MyCity(111,333) to Barbarian's city(111,334)
 23:51:33  Info: The Loyalty of this city is 88.
@@ -251,7 +251,7 @@ Displays a list of all alliances in stats within the given parameters. In the ex
 
 Displays a list of all castles owned by the specified alliance, or all with the specified city name, or all with the specified owner... within the map scan radius.
 
- . ```
+ ```
 1st Example:
 23:56:58 Command: searchcastle TuffGuys
 23:56:58 ===search castle for TuffGuys===
@@ -281,7 +281,7 @@ Displays a list of all castles owned by the specified alliance, or all with the 
 
 Displays a list of enemy castles within the mapscan radius, up to the specified max results.
 
- . ```
+ ```
 00:03:47  Command: searchenemies 1
 00:03:47  ===Enemy castles===
 00:03:47  Coords, State, Distance, Castle, Owner, Alliance, Prestige, Honor
@@ -295,7 +295,7 @@ Displays a list of enemy castles within the mapscan radius, up to the specified 
 
 Displays a list of heroes from Stats matching the hero name (or any) sorted by either lvl, atk, pol, or int. It will list page 1 of your query, or if given an optional page number it will list that page instead.
 
- . ```
+ ```
 16:54:31 Command: searchheroes * atk 100
 16:54:31 Page 100 of 8782 Pages
 "Rank","Name","Owner","Level","Atk","Int","Pol"
@@ -347,7 +347,7 @@ Sets member to vice host rank.
 
 Displays information and a URL link to attacks and defenses in your alliance war reports of the page specified. Displays page 1 if none is specified.
 
- . ```
+ ```
 00:11:03  Command: warreport
 00:11:04  Page: 1/1018
 00:11:04  ATT null Guy Attack City(111,222) on Mon May 23 2011 11:43:53 PM from Town(222,333) Guy to Town(222,222) EnemyGuy
@@ -362,7 +362,7 @@ Blah Blah Blah
 
 Looks up statistical information for the specified name.
 
- . ```
+ ```
 00:15:33  Command: who Bob
 00:15:34  Player info: bob, alliance: TuffGuys, castle: 1, pres: 3666417, honor: 0, rank: 123, pos: Captain, title: Knight, pop: 45678
 ```

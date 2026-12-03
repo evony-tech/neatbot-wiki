@@ -13,7 +13,7 @@ Used to apply holy water to a hero in the feasting hall. After the hero is water
 
 You can also opt to water a hero into another type of hero, ie - take your politics hero to attack so that it can hit npc10s. The /heropoints switch will allow you to do this. The rules for the /heropoints switch are the same as for the HeroPoints goal. In the above example, you could water your (for instance) intel hero named Smarty and assign all points into attack. Here are some more examples:
 
- .```
+ ```
 // reassign all points to attack attribute
 waterhero billybob /heropoints="att"
 

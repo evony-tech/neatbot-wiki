@@ -8,7 +8,7 @@
 
 This function returns the specified technology research level. For example to see what level archery you have:
 
- . ```
+ ```
 echo "I have archery level {city.getTechLevel(14)}"
 ```
 

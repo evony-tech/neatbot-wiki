@@ -29,7 +29,7 @@ The following functions can give further information about valleys, but are used
 
 **Examples**
 
- . ```
+ ```
 echo FieldIdToCoords(city.fields[0].id)
 
 outputs the coords of field[0] using the associated FieldId

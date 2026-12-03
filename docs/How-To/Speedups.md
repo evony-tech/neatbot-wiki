@@ -23,7 +23,7 @@ coins
 In addition to this parameter you can also use **/nowait**. This parameter tells the bot not to wait on the line to finish the execution of the command before continuing to the next line.
 
 #### Examples of using the /speedup and /nowait parameters.
- . ```
+ ```
 upgrade /speedup=coins barrack  // Instantly upgrades a barrack using coins.
 upgrade cottage /speedup="Beginner Guidelines"  // quotes are needed when using names with spaces.
 upgrade cottage /speedup=consume.2.a    // same as above, but using the item ID instead of its name.
@@ -40,7 +40,7 @@ demo forge /nowait /speedup="Primary Guidelines,Beginner Guidelines" // nowait i
 | researchspeedup | researchspeedup {Speed Up Name} | Speed up the current research with the speed up input. | researchspeedup coins |
 
 #### Examples of using the buildingspeedup and researchspeedup functions.
- . ```
+ ```
 // use Senior Guidelines, if it is needed.
 r = city.getActiveResearch()
 if r && TimeDiff(r.endTime)/1000 >= 8*3600 researchspeedup Senior Guidelines

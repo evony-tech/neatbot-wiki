@@ -26,7 +26,7 @@ The .property at the end is how you will specify which detail you are referencin
 
 **Examples**
 
- . ```
+ ```
 // Find the current number of trebs in the city, and build enough more to total 11k.
 current = city.fortification.rockfall
 need = 11000 - current

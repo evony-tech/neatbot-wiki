@@ -37,7 +37,7 @@ Requestresources tends to look more complicated than it is. The things to rememb
 
  * By default the bot will only allow 1 mission per destination at a time in the rally. This means if city A is sending to or returning from this requesting city, then another send from city A will not happen until the existing one lands and returns. You can override this using the /slots switch. For example:
 
- .```
+ ```
 requestresources /slots=3 any food 100m 1b 50m 100m
 requestresources any food 100m 1b 50m 100m /slots:2
 ```
