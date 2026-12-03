@@ -32,7 +32,9 @@ this is not actually currentTime... this is time of last login (in UNIX timestam
 
 date the account was created, in UNIX timestamp format.
 
-you can subtract that from timestamp of now and you have account age in milliseconds... you can divide that by (1k milliseconds * 60 seconds * 60 minutes * 24 hrs )= time in days```
+you can subtract that from timestamp of now and you have account age in milliseconds... you can divide that by (1k milliseconds * 60 seconds * 60 minutes * 24 hrs )= time in days
+
+```
 echo "account is {floor((date().time-player.playerInfo.createrTime)/1000/60/60/24)} days old."
 ```
 

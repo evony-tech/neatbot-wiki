@@ -14,14 +14,14 @@ In order to create a level 10 building, which requires the use of a Michaelangel
 
 The script:
 
- . ```
+ ```
 upgrade iron
 repeat
 ```
 
 Would only build all your iron mines to level 9 and stop. To create a level 10 building, you must specify:
 
- . ```
+ ```
 upgrade iron level9
 ```
 

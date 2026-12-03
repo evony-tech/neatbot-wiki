@@ -11,7 +11,7 @@ This script command will allow you to load a set of goals to be ran by the bot.
 
 An example of a use for this would be in a city used for trebbing. You could tell the bot to load goal set 1, where you have your npc farming and hero movement and such disabled, perform all the treb hits via scripts, and then reload your regular goal set 0 where you have npc farming and such enabled when the treb hits are done. A script doing this could be like so:
 
- . ```
+ ```
 //Trebbing Session
 gosub TrebSession
 

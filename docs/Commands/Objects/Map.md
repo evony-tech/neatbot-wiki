@@ -56,7 +56,7 @@ RelationIndex returns values from 0 ..6 as following:
 
 **Examples**
 
- . ```
+ ```
 fid = GetFieldId(123,456) // convert coordinates into FieldId
 mcb = GetDetailInfo(fid) // retrieve mapCastleBean object containing details for specified FieldId
 if mcb == null repeat // if the server did not send updated info, repeat last step

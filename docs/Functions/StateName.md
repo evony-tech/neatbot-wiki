@@ -11,7 +11,7 @@ This function converts the numeric status (ie - peace, truce, holiday) to a name
 
 Some examples:
 
- .```
+ ```
 // returns "truce"
 echo StateName(2) 
 
@@ -20,7 +20,7 @@ Results:
 18:29:27 Script stopped
 ```
 
- .```
+ ```
 // this finds the status of the city/valley at coordinates 123,456 and converts it into a word ("peace")
 echo GetDetailInfo("123.456").state
 echo StateName(GetDetailInfo("123,456").state)

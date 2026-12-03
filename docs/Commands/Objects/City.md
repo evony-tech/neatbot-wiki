@@ -78,7 +78,7 @@ y | int | Outputs the cities y location on the map.
 
 **Examples**
 
- . ```
+ ```
 //Check the status of my embassy
 ifgoto (city.castle.allowAlliance) itsOpen
 goto itsClosed

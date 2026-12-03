@@ -7,7 +7,7 @@
 
 This function will convert a string into an array of parameters. It will split any non-whitespace character, and can handle quotes and other punctuation.
 
- . ```
+ ```
 Example 1:
 arr = PrepareParameters("This is a test")
 echo arr

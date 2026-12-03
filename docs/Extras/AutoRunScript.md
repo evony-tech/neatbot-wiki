@@ -10,7 +10,7 @@ Your script contained in this file can be anything. Some common uses are to set 
 
 Keep in mind this runs in EVERY city at startup. If you want to use items or perform account maintenance type stuff, you will probably want those things only running from 1 city. You can add something like this to your script at start...
 
- . ```
+ ```
 if city.timeSlot != 0 goto allCities
 
 //put your stuff to perform here only in one city
@@ -22,7 +22,7 @@ label allCities
 
 Another example is for editing the auto use items list via script and also using special/promo limited items. This one will only run in the oldest (city.timeSlot = 0) city...
 
- . ```
+ ```
 label autorun
 
 if city.timeSlot != 0 return

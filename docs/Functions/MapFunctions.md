@@ -11,7 +11,7 @@ See also: FieldTypes
 This function returns an array of MapCastleBean objects within an area. The first fieldId will be the northwest (top left) most corner of the area. The second fieldId will be the southeast (bottom right) most corner of the area. Both values must be field id not coordinates. 
 
 This example returns an array of all MapCastleBean objects within the state of Friesland:
- . ```
+ ```
 scanrec 0,0 199,199
 castles = AllCastles(GetFieldId(0,0),GetFieldId(199,199))
 
@@ -20,7 +20,7 @@ Too long to post, just try it ;)
 ```
 
 This example will return an array of all MapCastleBean objects within a specified distance. Like a radius but in a rectangle...
- . ```
+ ```
 distance = 5
 execute "rescanrec {city.x - distance},{city.y - distance} {city.x + distance},{city.y + distance}"
 castles = AllCastles(GetFieldId(city.x - distance,city.y - distance),GetFieldId(city.x + distance , city.y + distance))
@@ -54,7 +54,7 @@ Result (debug off to reduce confusion/spam):
 This function converts a field id into coordinates.
 
 This example finds the coordinates of a field id:
- . ```
+ ```
 fid = 284460
 echo FieldIdToCoords(fid)
 
@@ -76,7 +76,7 @@ See also: FieldTypes
 This function can find objects on the map within a specified radius of the searching city. You can for example use FindField to generate a list of all players near you, or all npcs level 10 within 20 miles, or whatever. The FieldTypes usable with FindField are linked above. The level is optional and can be omitted, or you may use "0" for any level. You can echo the results directly, or find and manipulate them from $result.
 
 This example finds all the flats within a specified radius around your city, then echos the level of each:
- . ```
+ ```
 radius = 20
 execute "rescanmap {city.coords} {radius}"
 flats = FindField(city.x,city.y,radius,10)
@@ -108,7 +108,7 @@ Result (debug off to reduce confusion/spam):
 
 This example gets a list of all npcs level 10 within 20 miles of your city, and then sorts them into an array of nearest to furthest from your city. Note - these are fieldIds not coordinates. You can turn the fieldIds into coordinates using *FieldIdToCoords*
 
- . ```
+ ```
 list = FindField(city.x,city.y,20,12,10).sort(city.compareByDistanceToCastle)
 echo list
 
@@ -124,7 +124,7 @@ Result:
 This function finds the distance between two field ids and displays it in a nice readable format.
 
 Basic example:
- . ```
+ ```
 echo FormatDistance(12345,23456)
 
 Result:
@@ -135,7 +135,7 @@ Result:
 ```
 
 This example finds the distance between your own city and a target coordinates:
- . ```
+ ```
 targ = "123,456"
 targetId = GetFieldId(targ)
 distance = FormatDistance(city.fieldId,targetId)
@@ -167,14 +167,14 @@ This function is used to get detailed information about a field id. Field id is 
 ***CompareSeconds*** is the timestamp used to compare with for ExpireSeconds. The bot uses the current time if this is set to 0. The default is 0.
 
 This example returns previously cached map data if we have it cached less than 30 seconds ago (then it returns null, and auto-requests map update)
- . ```
+ ```
 id = GetFieldId(123,234)
 data = GetDetailInfo(id, false, 30) 
 data = GetDetailInfo(id, false, 0, date().getTime() - 30000) // same as the line above
 ```
 
 The above would make "data" into a variable containing the MapCastleBean object for that field id, which you could then reference, for example:
- . ```
+ ```
 id = GetFieldId(123,234)
 data = GetDetailInfo(id, false, 30) 
 if data == null repeat // repeat above if the map detail info is not available yet
@@ -188,7 +188,7 @@ Result:
 ```
 
 Or you can even echo the entire object with all it's properties like so:
- . ```
+ ```
 id = GetFieldId(123,234)
 data = GetDetailInfo(id, false, 30) 
 if data == null repeat // repeat above if the map detail info is not available yet
@@ -210,7 +210,7 @@ This function converts coordinates into a field id.
 The field id is a number between 0-63999. Each number directly corresponds to a square on the 800x800 grid map. The game server uses field ids to reference all the squares on the map... 0,0 has field id of 0.... 1,0 has field id of 1... 799,0 has field id of 799... 1,1 is field id 800... and so on. Many of the advanced scripting functions require you to convert your coordinates into fieldIds to use them.
 
 This example finds the coordinates of a field id:
- . ```
+ ```
 coords = "460,355"
 echo GetFieldId(coords)
 
@@ -229,7 +229,7 @@ Result:
 
 This function converts a numeric field value into a named string, for example:
 
- .```
+ ```
 // get the name of field type 3
 echo GetFieldName(3)
 
@@ -238,7 +238,7 @@ Result:
 18:42:43 Script stopped
 ```
 
- .```
+ ```
 // first get the type of the 1st valley held in the city, then get the name for that type
 echo city.fields[0].type
 echo GetFieldName(city.fields[0].type)
@@ -250,7 +250,7 @@ Result:
 ```
 The possible field numerics -> strings are as follows:
 
- .```
+ ```
 1  Forest    
 2  Desert    
 3  Hill      
@@ -266,7 +266,7 @@ The possible field numerics -> strings are as follows:
 
 This function returns the level of whatever is located at a certain field id.
 
- . ```
+ ```
 echo "The object on the map at {FieldIdToCoords(1234)} is level {GetLevel(1234)}." //This is a level 1 desert at coords 434,1 on the map
 
 Results: 
@@ -281,7 +281,7 @@ Results:
 
 This function returns the name of the state a field id is located in.
 
- . ```
+ ```
 echo "My city is located in {GetZoneName(city.fieldId)}."
 
 Results: 
@@ -297,7 +297,7 @@ Results:
 This function finds the distance between two sets of coordinates on the map.
 
 This example finds the distance between your own city and target coordinates, rounded to 2 decimal places:
- . ```
+ ```
 targX = 123
 targY = 456
 distance = round(MapDistance(city.x,city.y,targX,targY),2)
@@ -324,7 +324,7 @@ The function returns the state coordinates range, or null if invalid. You may us
 
 Some examples:
 
- .```
+ ```
 echo StateCoords("upper lorraine")  // outputs "0,400 199,599"
 echo StateCoords(8)                 // outputs "0,400 199,599"
 

@@ -13,7 +13,7 @@ Disconnects/connects the bot from/to the server using your local computer time. 
 
 Note that any script running that causes the bot to disconnect ***will continue running*** again once the bot reconnects.
 
- . ```
+ ```
 1: logout 1:00 29:00
 2: attack 400,400 any c:1000,s:1000
 3: repeat 3

@@ -7,7 +7,7 @@
 
 Used with *Gosub* at the end of a subroutine to return to the line that called it, and proceed from there.
 
- . ```
+ ```
 gosub medalfarm
 gosub trainarch
 gosub upgradecot

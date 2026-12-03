@@ -9,7 +9,7 @@ Allows you to jump to any label, anywhere in the script and then continue on dow
 
 In the following example, the bot will read the first line and echo the first message following it, then jump to the third label and echo that message, then jump to the second label and echo that message twice, and then for lack of another jump it will continue down the script to the third label again, echo that message, then jump back to the second label again... thus entering an endless loop of the second and third labels.
 
- . ```
+ ```
 label firstLabel
 1: echo "This is label 1's stuff"
 2: goto thirdLabel
@@ -23,7 +23,7 @@ label thirdLabel
 
 This produces the following results in the bot:
 
- . ```
+ ```
 16:53:21 This is label 1's stuff
 16:53:25 This is label 3's stuff
 16:53:29 This is label 2's stuff

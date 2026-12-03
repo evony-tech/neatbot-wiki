@@ -9,7 +9,7 @@
 
 Creates a placeholder within the scripts that can be referenced for a loop or goto command.
 
- . ```
+ ```
 attack 360,843 any t:400,b:400
 attack 344,567 any t:400,b:400
 attack 400,543 any t:400,b:400

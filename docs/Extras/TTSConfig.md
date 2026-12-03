@@ -10,7 +10,7 @@ Prior to version 3351T, the bot uses Google's free public TTS engine. Unfortunat
 
 The bot has built in support for Google, VoiceRSS and most other online TTS services already. An example of how you could use TTSConfig.txt for VoiceRSS would be:
 
- . ```
+ ```
 voicerss
 -key YOUR_API_KEY_HERE
 ```
@@ -19,13 +19,13 @@ You would get the above API key from the VoiceRSS website after you register.
 
 An example of how to use Google's TTS engine would be:
 
- . ```
+ ```
 google
 ```
 
 If you find and like another TTS engine, you can still set it up with this file. Here's a sample TTSConfig.txt contents for custom TTS engines:
 
- . ```
+ ```
 http://service_url/and_path
 -text textfield
 -language langfield=default_language

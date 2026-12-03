@@ -76,7 +76,7 @@ The .property at the end is how you will specify which detail you are referencin
 
 **Examples**
 
- . ```
+ ```
 // name and isPoliticsHero property
 if city.heroes[0].isPoliticsHero echo "Hero {city.heroes[0].name} is a politics hero."
 
