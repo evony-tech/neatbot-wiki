@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_from_commit": "b67b211e90629601b59a56773202d9abb31480d2",
- "page_count": 326,
+ "generated_from_commit": "9ee0d1a59e64006808225fecac03d2504e160a0b",
+ "page_count": 328,
  "pages": [
   {
    "title": "AddFriend",
@@ -850,6 +850,15 @@
    "tags": []
   },
   {
+   "title": "Travelinfo (Example)",
+   "path": "docs/Commands/Examples/TravelInfoExample.md",
+   "category_path": [
+    "Commands",
+    "Examples"
+   ],
+   "tags": []
+  },
+  {
    "title": "TroopAndResourceTotals",
    "path": "docs/Commands/Examples/TroopAndResourceTotals.md",
    "category_path": [
@@ -1268,6 +1277,15 @@
   {
    "title": "Server",
    "path": "docs/Commands/Objects/Server.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TroopBean",
+   "path": "docs/Commands/Objects/TroopBean.md",
    "category_path": [
     "Commands",
     "Objects"

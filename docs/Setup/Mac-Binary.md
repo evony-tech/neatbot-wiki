@@ -2,19 +2,16 @@
 
 > **Category:** Setup
 
-```
-'''Special thanks to Dismayed for this guide.
+**Special thanks to Dismayed for this guide.**
 
-Download the latest copy of the bot at''' http://forum.neatportal.com/viewforum.php?f=12.
+Download the latest copy of the bot at http://forum.neatportal.com/viewforum.php?f=12.
 
-**If you're a VIP member on the forum you can download the latest beta test version at** http://forum.neatportal.com/viewforum.php?f=21.
+If you're a VIP member on the forum you can download the latest beta test version at http://forum.neatportal.com/viewforum.php?f=21.
 
 *Make sure you download the Mac OSX Binary version, it will be a zip file for the download.*
-```
 
-```
 You can save the zip file anywhere you like. Unpack the archive, the NEAT.app will be what you double click to run the bot.
-```
+
 ![](http://imageshack.us/a/img20/9448/macsetup1n.jpg) *(dead link — no archive.org capture found)*
 
 ```

@@ -1,6 +1,6 @@
 # A–Z Index
 
-All 326 pages, alphabetically.
+All 328 pages, alphabetically.
 
 
 ## A
@@ -345,8 +345,10 @@ All 326 pages, alphabetically.
 - [TrainPol](docs/Goals/Hero-Goals/TrainPol.md)
 - [Transport](docs/Commands/Deployment/Transport.md)
 - [TravelInfo](docs/Commands/Informational-Commands/TravelInfo.md)
+- [TravelInfoExample](docs/Commands/Examples/TravelInfoExample.md)
 - [Troop](docs/Goals/Troop-Goals/Troop.md)
 - [TroopAndResourceTotals](docs/Commands/Examples/TroopAndResourceTotals.md)
+- [TroopBean](docs/Commands/Objects/TroopBean.md)
 - [TroopDelBadQue](docs/Goals/Troop-Goals/TroopDelBadQue.md)
 - [TroopGoal](docs/Commands/Deprecated-Commands/TroopGoal.md)
 - [TroopIdleQueueTime](docs/Goals/Troop-Goals/TroopIdleQueueTime.md)

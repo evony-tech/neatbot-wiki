@@ -13,5 +13,6 @@
 - [Player](Player.md)
 - [Researches](Researches.md)
 - [Server](Server.md)
+- [TroopBean](TroopBean.md)
 - [TroopStr](TroopStr.md)
 - [Unsorted](Unsorted.md)

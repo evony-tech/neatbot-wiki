@@ -1,7 +1,7 @@
 # NeatBot Wiki
 
 The community documentation for **NeatBot** — the classic Evony (age 1)
-automation bot. This repository is the old NeatBot wiki (326 pages: goals,
+automation bot. This repository is the old NeatBot wiki (328 pages: goals,
 script commands, functions, constants, how-to guides, and setup docs)
 converted to plain Markdown so anyone can read it on GitHub and improve it
 with normal pull requests.
