@@ -1,0 +1,2966 @@
+{
+ "schema": 1,
+ "generated_from_commit": "92f33d99f9cd4e35be6edeb9ce1d268d66eb40b0",
+ "page_count": 326,
+ "pages": [
+  {
+   "title": "AddFriend",
+   "path": "docs/Commands/Account-Commands/AddFriend.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Block",
+   "path": "docs/Commands/Account-Commands/Block.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuyItem",
+   "path": "docs/Commands/Account-Commands/BuyItem.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ChangeFlag",
+   "path": "docs/Commands/Account-Commands/ChangeFlag.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ChangePlayerName",
+   "path": "docs/Commands/Account-Commands/ChangePlayerName.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CleanNpcReports",
+   "path": "docs/Commands/Account-Commands/CleanNpcReports.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CleanReports",
+   "path": "docs/Commands/Account-Commands/CleanReports.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CompleteQuests",
+   "path": "docs/Commands/Account-Commands/CompleteQuests.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "DreamTruce",
+   "path": "docs/Commands/Account-Commands/DreamTruce.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Logout",
+   "path": "docs/Commands/Account-Commands/Logout.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "PromoAddFriend",
+   "path": "docs/Commands/Account-Commands/PromoAddFriend.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RemoveFriend",
+   "path": "docs/Commands/Account-Commands/RemoveFriend.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ResetPlayer",
+   "path": "docs/Commands/Account-Commands/ResetPlayer.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Truce",
+   "path": "docs/Commands/Account-Commands/Truce.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Unblock",
+   "path": "docs/Commands/Account-Commands/Unblock.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "UseItem",
+   "path": "docs/Commands/Account-Commands/UseItem.md",
+   "category_path": [
+    "Commands",
+    "Account Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "AbandonTown",
+   "path": "docs/Commands/City-Commands/AbandonTown.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuildCity",
+   "path": "docs/Commands/City-Commands/BuildCity.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuildingGoals",
+   "path": "docs/Commands/City-Commands/BuildingGoals.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CancelBuildcity",
+   "path": "docs/Commands/City-Commands/CancelBuildcity.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CancelBuilding",
+   "path": "docs/Commands/City-Commands/CancelBuilding.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CancelFortifications",
+   "path": "docs/Commands/City-Commands/CancelFortifications.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CancelResearch",
+   "path": "docs/Commands/City-Commands/CancelResearch.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CheckResearch",
+   "path": "docs/Commands/City-Commands/CheckResearch.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Config",
+   "path": "docs/Commands/City-Commands/Config.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Create",
+   "path": "docs/Commands/City-Commands/Create.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Demo",
+   "path": "docs/Commands/City-Commands/Demo.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "DemoSite",
+   "path": "docs/Commands/City-Commands/DemoSite.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "EvacuateTown",
+   "path": "docs/Commands/City-Commands/EvacuateTown.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Goal",
+   "path": "docs/Commands/City-Commands/Goal.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Levy",
+   "path": "docs/Commands/City-Commands/Levy.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "LoadGoals",
+   "path": "docs/Commands/City-Commands/LoadGoals.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RenameCity",
+   "path": "docs/Commands/City-Commands/RenameCity.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ResetGoals",
+   "path": "docs/Commands/City-Commands/ResetGoals.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SetFocus",
+   "path": "docs/Commands/City-Commands/SetFocus.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SetTaxRate",
+   "path": "docs/Commands/City-Commands/SetTaxRate.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "StartResearch",
+   "path": "docs/Commands/City-Commands/StartResearch.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TechGoals",
+   "path": "docs/Commands/City-Commands/TechGoals.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Teleport",
+   "path": "docs/Commands/City-Commands/Teleport.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Upgrade",
+   "path": "docs/Commands/City-Commands/Upgrade.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "WallDefense",
+   "path": "docs/Commands/City-Commands/WallDefense.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "WarTeleport",
+   "path": "docs/Commands/City-Commands/WarTeleport.md",
+   "category_path": [
+    "Commands",
+    "City Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Call",
+   "path": "docs/Commands/Control-Structures/Call.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Command",
+   "path": "docs/Commands/Control-Structures/Command.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "die",
+   "path": "docs/Commands/Control-Structures/die.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Echo",
+   "path": "docs/Commands/Control-Structures/Echo.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "End",
+   "path": "docs/Commands/Control-Structures/End.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Execute",
+   "path": "docs/Commands/Control-Structures/Execute.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Exit",
+   "path": "docs/Commands/Control-Structures/Exit.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Gosub",
+   "path": "docs/Commands/Control-Structures/Gosub.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "GosubReturn",
+   "path": "docs/Commands/Control-Structures/GosubReturn.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Goto",
+   "path": "docs/Commands/Control-Structures/Goto.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "If",
+   "path": "docs/Commands/Control-Structures/If.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "IfGosub",
+   "path": "docs/Commands/Control-Structures/IfGosub.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "IfGoto",
+   "path": "docs/Commands/Control-Structures/IfGoto.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Label",
+   "path": "docs/Commands/Control-Structures/Label.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Loop",
+   "path": "docs/Commands/Control-Structures/Loop.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Plan",
+   "path": "docs/Commands/Control-Structures/Plan.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Play",
+   "path": "docs/Commands/Control-Structures/Play.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Print",
+   "path": "docs/Commands/Control-Structures/Print.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Repeat",
+   "path": "docs/Commands/Control-Structures/Repeat.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Return",
+   "path": "docs/Commands/Control-Structures/Return.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Say",
+   "path": "docs/Commands/Control-Structures/Say.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Sleep",
+   "path": "docs/Commands/Control-Structures/Sleep.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Stop",
+   "path": "docs/Commands/Control-Structures/Stop.md",
+   "category_path": [
+    "Commands",
+    "Control Structures"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Attack",
+   "path": "docs/Commands/Deployment/Attack.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BigAttack",
+   "path": "docs/Commands/Deployment/BigAttack.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BigDeploy",
+   "path": "docs/Commands/Deployment/BigDeploy.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BigReinforce",
+   "path": "docs/Commands/Deployment/BigReinforce.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BigScout",
+   "path": "docs/Commands/Deployment/BigScout.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BigTransport",
+   "path": "docs/Commands/Deployment/BigTransport.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BreakGates",
+   "path": "docs/Commands/Deployment/BreakGates.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Capture",
+   "path": "docs/Commands/Deployment/Capture.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Deploy",
+   "path": "docs/Commands/Deployment/Deploy.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "EndGuardedAttack",
+   "path": "docs/Commands/Deployment/EndGuardedAttack.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "EndLoyaltyAttack",
+   "path": "docs/Commands/Deployment/EndLoyaltyAttack.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "EndSpamAttack",
+   "path": "docs/Commands/Deployment/EndSpamAttack.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "GuardedAttack",
+   "path": "docs/Commands/Deployment/GuardedAttack.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "IdRecall",
+   "path": "docs/Commands/Deployment/IdRecall.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "LoyaltyAttack",
+   "path": "docs/Commands/Deployment/LoyaltyAttack.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Recall",
+   "path": "docs/Commands/Deployment/Recall.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RecallAll",
+   "path": "docs/Commands/Deployment/RecallAll.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RecallHero",
+   "path": "docs/Commands/Deployment/RecallHero.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Reinforce",
+   "path": "docs/Commands/Deployment/Reinforce.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Scout",
+   "path": "docs/Commands/Deployment/Scout.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SetBallsUsed",
+   "path": "docs/Commands/Deployment/SetBallsUsed.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SetGuard",
+   "path": "docs/Commands/Deployment/SetGuard.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SpamAttack",
+   "path": "docs/Commands/Deployment/SpamAttack.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Transport",
+   "path": "docs/Commands/Deployment/Transport.md",
+   "category_path": [
+    "Commands",
+    "Deployment"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TroopGoal",
+   "path": "docs/Commands/Deprecated-Commands/TroopGoal.md",
+   "category_path": [
+    "Commands",
+    "Deprecated Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "MonitorCity",
+   "path": "docs/Commands/Examples/MonitorCity.md",
+   "category_path": [
+    "Commands",
+    "Examples"
+   ],
+   "tags": []
+  },
+  {
+   "title": "PeacetimeStatusChecker",
+   "path": "docs/Commands/Examples/PeacetimeStatusChecker.md",
+   "category_path": [
+    "Commands",
+    "Examples"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SortingMemberList",
+   "path": "docs/Commands/Examples/SortingMemberList.md",
+   "category_path": [
+    "Commands",
+    "Examples"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TradeScript",
+   "path": "docs/Commands/Examples/TradeScript.md",
+   "category_path": [
+    "Commands",
+    "Examples"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TroopAndResourceTotals",
+   "path": "docs/Commands/Examples/TroopAndResourceTotals.md",
+   "category_path": [
+    "Commands",
+    "Examples"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ChangeHeroName",
+   "path": "docs/Commands/Hero-Commands/ChangeHeroName.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "FindHero",
+   "path": "docs/Commands/Hero-Commands/FindHero.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "FireHero",
+   "path": "docs/Commands/Hero-Commands/FireHero.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "GetSpamHero",
+   "path": "docs/Commands/Hero-Commands/GetSpamHero.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "HeroRoute",
+   "path": "docs/Commands/Hero-Commands/HeroRoute.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ListAllHeroes",
+   "path": "docs/Commands/Hero-Commands/ListAllHeroes.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": [
+    "Informational Commands"
+   ]
+  },
+  {
+   "title": "PersuadeHero",
+   "path": "docs/Commands/Hero-Commands/PersuadeHero.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ReleaseHero",
+   "path": "docs/Commands/Hero-Commands/ReleaseHero.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RenameHero",
+   "path": "docs/Commands/Hero-Commands/RenameHero.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RewardHeroes",
+   "path": "docs/Commands/Hero-Commands/RewardHeroes.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SetMayor",
+   "path": "docs/Commands/Hero-Commands/SetMayor.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SetMayorByName",
+   "path": "docs/Commands/Hero-Commands/SetMayorByName.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "UpLevelHeroes",
+   "path": "docs/Commands/Hero-Commands/UpLevelHeroes.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "UseAngelItem",
+   "path": "docs/Commands/Hero-Commands/UseAngelItem.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "UseDevilItem",
+   "path": "docs/Commands/Hero-Commands/UseDevilItem.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "UseHeroItem",
+   "path": "docs/Commands/Hero-Commands/UseHeroItem.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "WaitHero",
+   "path": "docs/Commands/Hero-Commands/WaitHero.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "WaitHeroLost",
+   "path": "docs/Commands/Hero-Commands/WaitHeroLost.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "WaterHero",
+   "path": "docs/Commands/Hero-Commands/WaterHero.md",
+   "category_path": [
+    "Commands",
+    "Hero Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "AllianceChat",
+   "path": "docs/Commands/Informational-Commands/AllianceChat.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "HeroPoints",
+   "path": "docs/Commands/Informational-Commands/HeroPoints.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ListBuffs",
+   "path": "docs/Commands/Informational-Commands/ListBuffs.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ListCommands",
+   "path": "docs/Commands/Informational-Commands/ListCommands.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ListItems",
+   "path": "docs/Commands/Informational-Commands/ListItems.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ListMedals",
+   "path": "docs/Commands/Informational-Commands/ListMedals.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Post",
+   "path": "docs/Commands/Informational-Commands/Post.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RescanMap",
+   "path": "docs/Commands/Informational-Commands/RescanMap.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RescanRec",
+   "path": "docs/Commands/Informational-Commands/RescanRec.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ScanMap",
+   "path": "docs/Commands/Informational-Commands/ScanMap.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ScanRec",
+   "path": "docs/Commands/Informational-Commands/ScanRec.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Screen",
+   "path": "docs/Commands/Informational-Commands/Screen.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TravelInfo",
+   "path": "docs/Commands/Informational-Commands/TravelInfo.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Whisper",
+   "path": "docs/Commands/Informational-Commands/Whisper.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "WorldChat",
+   "path": "docs/Commands/Informational-Commands/WorldChat.md",
+   "category_path": [
+    "Commands",
+    "Informational Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Army",
+   "path": "docs/Commands/Objects/Army.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Building",
+   "path": "docs/Commands/Objects/Building.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Castle",
+   "path": "docs/Commands/Objects/Castle.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "City",
+   "path": "docs/Commands/Objects/City.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CityResource",
+   "path": "docs/Commands/Objects/CityResource.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Field",
+   "path": "docs/Commands/Objects/Field.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Heroes",
+   "path": "docs/Commands/Objects/Heroes.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Map",
+   "path": "docs/Commands/Objects/Map.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Market",
+   "path": "docs/Commands/Objects/Market.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Player",
+   "path": "docs/Commands/Objects/Player.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Researches",
+   "path": "docs/Commands/Objects/Researches.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Server",
+   "path": "docs/Commands/Objects/Server.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TroopStr",
+   "path": "docs/Commands/Objects/TroopStr.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Unsorted",
+   "path": "docs/Commands/Objects/Unsorted.md",
+   "category_path": [
+    "Commands",
+    "Objects"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Buy",
+   "path": "docs/Commands/Resource-Commands/Buy.md",
+   "category_path": [
+    "Commands",
+    "Resource Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CancelTrade",
+   "path": "docs/Commands/Resource-Commands/CancelTrade.md",
+   "category_path": [
+    "Commands",
+    "Resource Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "DumpResource",
+   "path": "docs/Commands/Resource-Commands/DumpResource.md",
+   "category_path": [
+    "Commands",
+    "Resource Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Sell",
+   "path": "docs/Commands/Resource-Commands/Sell.md",
+   "category_path": [
+    "Commands",
+    "Resource Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CancelTroopQueues",
+   "path": "docs/Commands/Troop-Commands/CancelTroopQueues.md",
+   "category_path": [
+    "Commands",
+    "Troop Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Disband",
+   "path": "docs/Commands/Troop-Commands/Disband.md",
+   "category_path": [
+    "Commands",
+    "Troop Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "DumpTroop",
+   "path": "docs/Commands/Troop-Commands/DumpTroop.md",
+   "category_path": [
+    "Commands",
+    "Troop Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "HealTroops",
+   "path": "docs/Commands/Troop-Commands/HealTroops.md",
+   "category_path": [
+    "Commands",
+    "Troop Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Train",
+   "path": "docs/Commands/Troop-Commands/Train.md",
+   "category_path": [
+    "Commands",
+    "Troop Commands"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuildDate",
+   "path": "docs/Constants/BuildDate.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuildingTypes",
+   "path": "docs/Constants/BuildingTypes.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuildName",
+   "path": "docs/Constants/BuildName.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuildVersion",
+   "path": "docs/Constants/BuildVersion.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "FieldId",
+   "path": "docs/Constants/FieldId.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "FieldTypes",
+   "path": "docs/Constants/FieldTypes.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Operators",
+   "path": "docs/Constants/Operators.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "PlayerState",
+   "path": "docs/Constants/PlayerState.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ResearchTypes",
+   "path": "docs/Constants/ResearchTypes.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ResourceId",
+   "path": "docs/Constants/ResourceId.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SpeedUpItems",
+   "path": "docs/Constants/SpeedUpItems.md",
+   "category_path": [
+    "Constants"
+   ],
+   "tags": []
+  },
+  {
+   "title": "AppendGoals",
+   "path": "docs/Extras/AppendGoals.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "AutoRunScript",
+   "path": "docs/Extras/AutoRunScript.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CmdParms",
+   "path": "docs/Extras/CmdParms.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Config.sol",
+   "path": "docs/Extras/Config.sol.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NEATO",
+   "path": "docs/Extras/NEATO.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NewCityGoals",
+   "path": "docs/Extras/NewCityGoals.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NewCityScript",
+   "path": "docs/Extras/NewCityScript.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "PrependGoals",
+   "path": "docs/Extras/PrependGoals.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TTSConfig",
+   "path": "docs/Extras/TTSConfig.md",
+   "category_path": [
+    "Extras"
+   ],
+   "tags": []
+  },
+  {
+   "title": "AnyIdleHero",
+   "path": "docs/Functions/AnyIdleHero.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Arrays",
+   "path": "docs/Functions/Arrays.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BotInformation",
+   "path": "docs/Functions/BotInformation.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuildingFunctions",
+   "path": "docs/Functions/BuildingFunctions.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "BuyPrice",
+   "path": "docs/Functions/BuyPrice.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "callScript",
+   "path": "docs/Functions/callScript.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CreateFunction",
+   "path": "docs/Functions/CreateFunction.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "date",
+   "path": "docs/Functions/date.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "DocumentationPending",
+   "path": "docs/Functions/DocumentationPending.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "findfield",
+   "path": "docs/Functions/findfield.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "foodConsumeRate",
+   "path": "docs/Functions/foodConsumeRate.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "getAvailableTroop",
+   "path": "docs/Functions/getAvailableTroop.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "getCarryingLoad",
+   "path": "docs/Functions/getCarryingLoad.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "GetItem",
+   "path": "docs/Functions/GetItem.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "getMayor",
+   "path": "docs/Functions/getMayor.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "GetTechLevel",
+   "path": "docs/Functions/GetTechLevel.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "getTravelTime",
+   "path": "docs/Functions/getTravelTime.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "GetTroops",
+   "path": "docs/Functions/GetTroops.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "hasTech",
+   "path": "docs/Functions/hasTech.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "HeroFunctions",
+   "path": "docs/Functions/HeroFunctions.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "incomingResources",
+   "path": "docs/Functions/incomingResources.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "IsHeroInCastle",
+   "path": "docs/Functions/IsHeroInCastle.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ItemCount",
+   "path": "docs/Functions/ItemCount.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "JSON",
+   "path": "docs/Functions/JSON.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "MapFunctions",
+   "path": "docs/Functions/MapFunctions.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "MarketUpdate",
+   "path": "docs/Functions/MarketUpdate.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Math",
+   "path": "docs/Functions/Math.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ParseInteger",
+   "path": "docs/Functions/ParseInteger.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "PrepareParameters",
+   "path": "docs/Functions/PrepareParameters.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SellPrice",
+   "path": "docs/Functions/SellPrice.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "StateName",
+   "path": "docs/Functions/StateName.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Strings",
+   "path": "docs/Functions/Strings.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "XML",
+   "path": "docs/Functions/XML.md",
+   "category_path": [
+    "Functions"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Build",
+   "path": "docs/Goals/City-Goals/Build.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Comfort",
+   "path": "docs/Goals/City-Goals/Comfort.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": [
+    "Config Goal",
+    "City Commands"
+   ]
+  },
+  {
+   "title": "ComfortPolicy",
+   "path": "docs/Goals/City-Goals/ComfortPolicy.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "DistancePolicy",
+   "path": "docs/Goals/City-Goals/DistancePolicy.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": [
+    "NPC Goals",
+    "Valley Goals"
+   ]
+  },
+  {
+   "title": "FeastingHallSpace",
+   "path": "docs/Goals/City-Goals/FeastingHallSpace.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": [
+    "Config Goal",
+    "Hero Goals"
+   ]
+  },
+  {
+   "title": "Fortification",
+   "path": "docs/Goals/City-Goals/Fortification.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "FortificationGoal",
+   "path": "docs/Goals/City-Goals/FortificationGoal.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "FortsUseReserved",
+   "path": "docs/Goals/City-Goals/FortsUseReserved.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "NoHealing",
+   "path": "docs/Goals/City-Goals/NoHealing.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "NoMayor",
+   "path": "docs/Goals/City-Goals/NoMayor.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": [
+    "Config Goal",
+    "Hero Goals"
+   ]
+  },
+  {
+   "title": "ProcessingPolicy",
+   "path": "docs/Goals/City-Goals/ProcessingPolicy.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RallyPolicy",
+   "path": "docs/Goals/City-Goals/RallyPolicy.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ReportsToKeep",
+   "path": "docs/Goals/City-Goals/ReportsToKeep.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TaxPolicy",
+   "path": "docs/Goals/City-Goals/TaxPolicy.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": [
+    "Resource Goals"
+   ]
+  },
+  {
+   "title": "WallQueueTime",
+   "path": "docs/Goals/City-Goals/WallQueueTime.md",
+   "category_path": [
+    "Goals",
+    "City Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "AttackGap",
+   "path": "docs/Goals/Combat-Goals/AttackGap.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "DefenseCooldown",
+   "path": "docs/Goals/Combat-Goals/DefenseCooldown.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "DefensePolicy",
+   "path": "docs/Goals/Combat-Goals/DefensePolicy.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Embassy",
+   "path": "docs/Goals/Combat-Goals/Embassy.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "Gate",
+   "path": "docs/Goals/Combat-Goals/Gate.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "GatePolicy",
+   "path": "docs/Goals/Combat-Goals/GatePolicy.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Hiding",
+   "path": "docs/Goals/Combat-Goals/Hiding.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "MonitorArmy",
+   "path": "docs/Goals/Combat-Goals/MonitorArmy.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "WarRules",
+   "path": "docs/Goals/Combat-Goals/WarRules.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "WarTown",
+   "path": "docs/Goals/Combat-Goals/WarTown.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "WarTownPolicy",
+   "path": "docs/Goals/Combat-Goals/WarTownPolicy.md",
+   "category_path": [
+    "Goals",
+    "Combat Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Abandon",
+   "path": "docs/Goals/General-Goals/Abandon.md",
+   "category_path": [
+    "Goals",
+    "General Goals"
+   ],
+   "tags": [
+    "Config Goal",
+    "City Commands"
+   ]
+  },
+  {
+   "title": "Obsolete",
+   "path": "docs/Goals/General-Goals/Obsolete.md",
+   "category_path": [
+    "Goals",
+    "General Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Research",
+   "path": "docs/Goals/General-Goals/Research.md",
+   "category_path": [
+    "Goals",
+    "General Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SchedulePolicy",
+   "path": "docs/Goals/General-Goals/SchedulePolicy.md",
+   "category_path": [
+    "Goals",
+    "General Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "CapturedFireLimit",
+   "path": "docs/Goals/Hero-Goals/CapturedFireLimit.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "FastHero",
+   "path": "docs/Goals/Hero-Goals/FastHero.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "Hero",
+   "path": "docs/Goals/Hero-Goals/Hero.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "HeroFireLimit",
+   "path": "docs/Goals/Hero-Goals/HeroFireLimit.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "HomeHeroes",
+   "path": "docs/Goals/Hero-Goals/HomeHeroes.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "KeepAttHome",
+   "path": "docs/Goals/Hero-Goals/KeepAttHome.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "KeepCapturedHeroes",
+   "path": "docs/Goals/Hero-Goals/KeepCapturedHeroes.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "KeepHeroes",
+   "path": "docs/Goals/Hero-Goals/KeepHeroes.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NoLevelHeroes",
+   "path": "docs/Goals/Hero-Goals/NoLevelHeroes.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NpcHeroes",
+   "path": "docs/Goals/Hero-Goals/NpcHeroes.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "NPC Goals"
+   ]
+  },
+  {
+   "title": "SpamHeroes",
+   "path": "docs/Goals/Hero-Goals/SpamHeroes.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Training",
+   "path": "docs/Goals/Hero-Goals/Training.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Config Goal",
+    "NPC Goals"
+   ]
+  },
+  {
+   "title": "Training10",
+   "path": "docs/Goals/Hero-Goals/Training10.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Config Goal",
+    "NPC Goals"
+   ]
+  },
+  {
+   "title": "TrainingHero",
+   "path": "docs/Goals/Hero-Goals/TrainingHero.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Troop Goals"
+   ]
+  },
+  {
+   "title": "TrainInt",
+   "path": "docs/Goals/Hero-Goals/TrainInt.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "TrainPol",
+   "path": "docs/Goals/Hero-Goals/TrainPol.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "ValleyHeroes",
+   "path": "docs/Goals/Hero-Goals/ValleyHeroes.md",
+   "category_path": [
+    "Goals",
+    "Hero Goals"
+   ],
+   "tags": [
+    "Valley Goals"
+   ]
+  },
+  {
+   "title": "AbandonFlats",
+   "path": "docs/Goals/NPC-Goals/AbandonFlats.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "AcquireFlats",
+   "path": "docs/Goals/NPC-Goals/AcquireFlats.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Config Goal",
+    "Valley Goals"
+   ]
+  },
+  {
+   "title": "BuildNpc",
+   "path": "docs/Goals/NPC-Goals/BuildNpc.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "ExcludeList",
+   "path": "docs/Goals/NPC-Goals/ExcludeList.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Valley Goals"
+   ]
+  },
+  {
+   "title": "FarmingCycle",
+   "path": "docs/Goals/NPC-Goals/FarmingCycle.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "FarmingCycleMin",
+   "path": "docs/Goals/NPC-Goals/FarmingCycleMin.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "FarmingPolicy",
+   "path": "docs/Goals/NPC-Goals/FarmingPolicy.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Npc",
+   "path": "docs/Goals/NPC-Goals/Npc.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "NpcBounds",
+   "path": "docs/Goals/NPC-Goals/NpcBounds.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NpcBuildPolicy",
+   "path": "docs/Goals/NPC-Goals/NpcBuildPolicy.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NpcLimit",
+   "path": "docs/Goals/NPC-Goals/NpcLimit.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "NpcLimits",
+   "path": "docs/Goals/NPC-Goals/NpcLimits.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NpcList",
+   "path": "docs/Goals/NPC-Goals/NpcList.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "NpcTeams",
+   "path": "docs/Goals/NPC-Goals/NpcTeams.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": [
+    "Valley Goals"
+   ]
+  },
+  {
+   "title": "NpcTroops",
+   "path": "docs/Goals/NPC-Goals/NpcTroops.md",
+   "category_path": [
+    "Goals",
+    "NPC Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "KeepResources",
+   "path": "docs/Goals/Resource-Goals/KeepResources.md",
+   "category_path": [
+    "Goals",
+    "Resource Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Production",
+   "path": "docs/Goals/Resource-Goals/Production.md",
+   "category_path": [
+    "Goals",
+    "Resource Goals"
+   ],
+   "tags": [
+    "City Commands"
+   ]
+  },
+  {
+   "title": "RequestResources",
+   "path": "docs/Goals/Resource-Goals/RequestResources.md",
+   "category_path": [
+    "Goals",
+    "Resource Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ResourceLimits",
+   "path": "docs/Goals/Resource-Goals/ResourceLimits.md",
+   "category_path": [
+    "Goals",
+    "Resource Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SendResources",
+   "path": "docs/Goals/Resource-Goals/SendResources.md",
+   "category_path": [
+    "Goals",
+    "Resource Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Trade",
+   "path": "docs/Goals/Resource-Goals/Trade.md",
+   "category_path": [
+    "Goals",
+    "Resource Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "TradePolicy",
+   "path": "docs/Goals/Resource-Goals/TradePolicy.md",
+   "category_path": [
+    "Goals",
+    "Resource Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "WarehousePolicy",
+   "path": "docs/Goals/Resource-Goals/WarehousePolicy.md",
+   "category_path": [
+    "Goals",
+    "Resource Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "KeepTroops",
+   "path": "docs/Goals/Troop-Goals/KeepTroops.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RequestTroops",
+   "path": "docs/Goals/Troop-Goals/RequestTroops.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ReservedBarrack",
+   "path": "docs/Goals/Troop-Goals/ReservedBarrack.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "SendTroops",
+   "path": "docs/Goals/Troop-Goals/SendTroops.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Troop",
+   "path": "docs/Goals/Troop-Goals/Troop.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "TroopDelBadQue",
+   "path": "docs/Goals/Troop-Goals/TroopDelBadQue.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "TroopIdleQueueTime",
+   "path": "docs/Goals/Troop-Goals/TroopIdleQueueTime.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "TroopIncrement",
+   "path": "docs/Goals/Troop-Goals/TroopIncrement.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "TroopQueueTime",
+   "path": "docs/Goals/Troop-Goals/TroopQueueTime.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "TroopsUsePopMax",
+   "path": "docs/Goals/Troop-Goals/TroopsUsePopMax.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "TroopsUseReserved",
+   "path": "docs/Goals/Troop-Goals/TroopsUseReserved.md",
+   "category_path": [
+    "Goals",
+    "Troop Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "AbandonAllValleys",
+   "path": "docs/Goals/Valley-Goals/AbandonAllValleys.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Hunting",
+   "path": "docs/Goals/Valley-Goals/Hunting.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "HuntingPos",
+   "path": "docs/Goals/Valley-Goals/HuntingPos.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "HuntingType",
+   "path": "docs/Goals/Valley-Goals/HuntingType.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SafeValleyFarming",
+   "path": "docs/Goals/Valley-Goals/SafeValleyFarming.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Valley",
+   "path": "docs/Goals/Valley-Goals/Valley.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "ValleyFarming",
+   "path": "docs/Goals/Valley-Goals/ValleyFarming.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "ValleyLimit",
+   "path": "docs/Goals/Valley-Goals/ValleyLimit.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ValleyMin",
+   "path": "docs/Goals/Valley-Goals/ValleyMin.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": [
+    "Config Goal"
+   ]
+  },
+  {
+   "title": "ValleyTroops",
+   "path": "docs/Goals/Valley-Goals/ValleyTroops.md",
+   "category_path": [
+    "Goals",
+    "Valley Goals"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Abbreviations",
+   "path": "docs/How-To/Abbreviations.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "AutorunScripts",
+   "path": "docs/How-To/AutorunScripts.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Captcha",
+   "path": "docs/How-To/Captcha.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "FAQ",
+   "path": "docs/How-To/FAQ.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "ForumLinking",
+   "path": "docs/How-To/ForumLinking.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "GlobalGoals",
+   "path": "docs/How-To/GlobalGoals.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "InLineCommands",
+   "path": "docs/How-To/InLineCommands.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Items",
+   "path": "docs/How-To/Items.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "LumberFarming",
+   "path": "docs/How-To/LumberFarming.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "MapColors",
+   "path": "docs/How-To/MapColors.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Proxies",
+   "path": "docs/How-To/Proxies.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "References",
+   "path": "docs/How-To/References.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "References-Kento11",
+   "path": "docs/How-To/References-Kento11.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "RemoteCommands",
+   "path": "docs/How-To/RemoteCommands.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "SmartFarming",
+   "path": "docs/How-To/SmartFarming.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Speedups",
+   "path": "docs/How-To/Speedups.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "StartupParameters",
+   "path": "docs/How-To/StartupParameters.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "StorageLocations",
+   "path": "docs/How-To/StorageLocations.md",
+   "category_path": [
+    "How-To"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Comments",
+   "path": "docs/Scripts/Comments.md",
+   "category_path": [
+    "Scripts"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Debugging",
+   "path": "docs/Scripts/Debugging.md",
+   "category_path": [
+    "Scripts"
+   ],
+   "tags": []
+  },
+  {
+   "title": "GoalsForDummies",
+   "path": "docs/Scripts/GoalsForDummies.md",
+   "category_path": [
+    "Scripts"
+   ],
+   "tags": []
+  },
+  {
+   "title": "HeroString",
+   "path": "docs/Scripts/HeroString.md",
+   "category_path": [
+    "Scripts"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Scr1ptingForDummies",
+   "path": "docs/Scripts/Scr1ptingForDummies.md",
+   "category_path": [
+    "Scripts"
+   ],
+   "tags": [
+    "CategoryScripts"
+   ]
+  },
+  {
+   "title": "SyntaxHighlighting",
+   "path": "docs/Scripts/SyntaxHighlighting.md",
+   "category_path": [
+    "Scripts"
+   ],
+   "tags": []
+  },
+  {
+   "title": "AutoTeleporter",
+   "path": "docs/Setup/AutoTeleporter.md",
+   "category_path": [
+    "Setup"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Director",
+   "path": "docs/Setup/Director.md",
+   "category_path": [
+    "Setup"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Linux Binary",
+   "path": "docs/Setup/Linux-Binary.md",
+   "category_path": [
+    "Setup"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Mac Binary",
+   "path": "docs/Setup/Mac-Binary.md",
+   "category_path": [
+    "Setup"
+   ],
+   "tags": []
+  },
+  {
+   "title": "MacManager",
+   "path": "docs/Setup/MacManager.md",
+   "category_path": [
+    "Setup"
+   ],
+   "tags": []
+  },
+  {
+   "title": "Windows Binary",
+   "path": "docs/Setup/Windows-Binary.md",
+   "category_path": [
+    "Setup"
+   ],
+   "tags": []
+  }
+ ]
+}
